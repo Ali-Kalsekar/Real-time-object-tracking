@@ -1,5 +1,5 @@
 # Real-Time Multi-Object Tracking System
-> Last automated login update: 2026-12-02 17:51:50
+> Last automated login update: 2026-12-03 12:15:36
 
 
 Real-time person detection and tracking with YOLOv8, DeepSORT, and ReID.
